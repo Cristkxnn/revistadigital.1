@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Ficha de Usuario</title>
+</head>
+<body>
+
+    <div class="user-form-wrap">
+        <form class="user-form">
+
+            <h1 class="form-title">Ficha de Usuario</h1>
+
+            <fieldset>
+                <legend>Datos Personales</legend>
+
+                <label>
+                    Documento de Identificación
+                    <input type="text" name="documento" placeholder="0000 00000 0000" required>
+                </label>
+
+                <label>
+                    Nombre
+                    <input type="text" name="nombre" required>
+                </label>
+
+                <label>
+                    Dirección
+                    <input type="text" name="direccion" required>
+                </label>
+
+                <label>
+                    País
+                    <select name="pais" required>
+                        <option value="" disabled selected>Seleccione un país</option>
+                        <option value="GT">Guatemala</option>
+                        <option value="MX">México</option>
+                        <option value="SV">El Salvador</option>
+                        <option value="HN">Honduras</option>
+                        <option value="CR">Costa Rica</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </label>
+
+                <label>
+                    E-Mail
+                    <input type="email" name="email" required>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos Laborales</legend>
+
+                <label>
+                    Empresa
+                    <input type="text" name="empresa">
+                </label>
+
+                <label>
+                    Sueldo ordinario
+                    <input type="number" name="sueldo" min="0" step="0.01">
+                </label>
+
+                <label>
+                    Bonificación
+                    <input type="number" name="bonificacion" min="0" step="0.01">
+                </label>
+            </fieldset>
+
+            <input type="submit" value="Enviar Datos" class="btn-enviar">
+
+        </form>
+    </div>
+
+</body>
+</html>

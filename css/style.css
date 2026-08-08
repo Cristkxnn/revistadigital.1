@@ -18,6 +18,105 @@ h1, h2, h3, h4 {
     letter-spacing: 0.03em;
 }
 
+/* ---------- Formulario: Ficha de Usuario, Login, Registro ---------- */
+
+.user-form-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+form.user-form {
+    width: 100%;
+    max-width: 640px;
+    border: 1px solid #1a1a1a;
+    padding: 2rem;
+    font-size: 1rem;
+}
+
+.form-title {
+    text-align: center;
+    margin: 0 0 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.user-form fieldset {
+    border: 1px solid #1a1a1a;
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+.user-form legend {
+    padding: 0 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: bold;
+    color: #8a1c1c;
+}
+
+.user-form label {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.user-form input:not([type="submit"]),
+.user-form select {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid #1a1a1a;
+    background-color: #fafaf8;
+    color: #1a1a1a;
+}
+
+.user-form input:focus,
+.user-form select:focus {
+    outline: 2px solid #8a1c1c;
+    outline-offset: 1px;
+}
+
+.btn-enviar {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    padding: 0.75rem 1.75rem;
+    background-color: #1a1a1a;
+    color: #fafaf8;
+    border: 1px solid #1a1a1a;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-family: inherit;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #8a1c1c;
+    border-color: #8a1c1c;
+}
+
+.form-switch {
+    border: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.form-switch a {
+    color: #8a1c1c;
+    text-decoration: underline;
+}
+
+.form-switch a:hover {
+    color: #1a1a1a;
+}
+
 /* ---------- Header / Nav ---------- */
 
 header, footer {
@@ -37,6 +136,8 @@ header h1 {
 nav {
     background-color: #ffffff;
     border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
 }
 
 nav ul {
@@ -204,3 +305,4 @@ footer {
         font-size: 1.05rem;
     }
 }
+
